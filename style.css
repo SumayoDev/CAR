@@ -1,0 +1,118 @@
+header{
+    background-color: #030915;
+    display: flex;
+    justify-content: space-around;
+    height: 96vh;
+    font-family: sans-serif;
+    
+}
+*{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+   
+}
+ul{
+    color: white;
+    display: flex;
+    gap: 3rem;
+    margin-left: 650px;
+   margin-top: 21px;
+}
+.divs{
+    color: white;
+    position: absolute;
+    margin-right: 510px;
+    margin-top: 120px;
+     
+}
+.btn {
+    background-color: #030915;
+    color: white;
+    width: 150px;
+    padding: 10px;
+    border: 2px solid white;
+    margin-top: 10px;
+}
+.cars{
+    margin-top: 100px;
+    text-align: center;
+
+}
+.www{
+    margin-top: 120px;
+    text-align: center;
+}
+
+.sumayo{
+   background-image: url(/img/Rectangle\ 54.png);
+   width: 80%;
+   height: 55vh;
+   border-radius: 20px;
+   margin-left: 100px;
+   
+}
+.sumayo h1 {
+    color: white;
+    margin-left: 40px;
+    padding-top: 70px;
+    font-size: 48px;
+}
+.sumayo button {
+    border: 2px solid white;
+    background-color: #030915;
+    color: white;
+    width: 110px;
+    height: 5vh;
+    border-radius: 6px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+.xali{
+    text-align: center;
+    margin-top: 40px;
+    margin-right: 50px;
+
+    
+}
+.cajab{
+    background-color: #071633;
+    width: 300px;
+    height: 48vh;
+    color: white;
+    margin-left: 50px;
+    margin-top: 40px;
+    padding-top: 20PX;
+    border-radius:10px ;
+}
+.cajab button {
+    background-color:transparent ;
+    color: aliceblue;
+    margin-top: 40px;
+    margin-left: 30px;
+    border: none;
+   
+}
+
+.nass {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+
+footer {
+    background-color: #071633;
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    justify-content: space-evenly;
+}
+.footer-text{
+   margin-left: 250px;
+}
+
